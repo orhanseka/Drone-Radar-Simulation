@@ -76,3 +76,10 @@ python3 security_track.py --zone 0.3,0.1,0.7,0.7 --show-status --log-events even
 Logs contain entries such as `{ "timestamp": 169..., "event": "track_created", "id": 3, "kind": "Human", "distance_px": 0.4, "speed_px_s": 0.0 }` and `zone_entry` records whenever a tracked object enters the alarm zone.
 
 Press `q` or `Esc` to exit the viewer.
+
+---
+
+## Suggestions
+
+1. Add sound cues or a web dashboard for alerts.
+2. Fuse frame dimension metadata to improve distance estimation and overlay accuracy.

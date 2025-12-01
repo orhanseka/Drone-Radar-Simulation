@@ -1,0 +1,5188 @@
+[
+  {
+    "timestamp": 1764618990.6127832,
+    "event": "track_created",
+    "id": 1,
+    "kind": "Yapay",
+    "distance_px": 0.0,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.448834,
+    "event": "track_created",
+    "id": 2,
+    "kind": "Yapay",
+    "distance_px": 579.9077512846332,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 3,
+    "kind": "Yapay",
+    "distance_px": 753.1248236514316,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 4,
+    "kind": "Yapay",
+    "distance_px": 670.4520862820847,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 5,
+    "kind": "Yapay",
+    "distance_px": 825.136352368504,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 6,
+    "kind": "Yapay",
+    "distance_px": 539.5600059307584,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 7,
+    "kind": "Yapay",
+    "distance_px": 1052.403439751125,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 8,
+    "kind": "Yapay",
+    "distance_px": 475.716302012029,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 9,
+    "kind": "Yapay",
+    "distance_px": 930.7421769749128,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 10,
+    "kind": "Yapay",
+    "distance_px": 558.3780081629291,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 11,
+    "kind": "Yapay",
+    "distance_px": 1023.3674804291956,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 12,
+    "kind": "Yapay",
+    "distance_px": 744.5676597865368,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 13,
+    "kind": "Yapay",
+    "distance_px": 877.1869812075416,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 14,
+    "kind": "Yapay",
+    "distance_px": 956.1385882810085,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 15,
+    "kind": "Yapay",
+    "distance_px": 968.7146122568814,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 16,
+    "kind": "Yapay",
+    "distance_px": 361.4194239384486,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 17,
+    "kind": "Yapay",
+    "distance_px": 75.15317691222374,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 18,
+    "kind": "Yapay",
+    "distance_px": 332.8453094156504,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 19,
+    "kind": "Yapay",
+    "distance_px": 731.7075918698671,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 20,
+    "kind": "Yapay",
+    "distance_px": 253.17977802344328,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 21,
+    "kind": "Yapay",
+    "distance_px": 945.6955112508466,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 22,
+    "kind": "Yapay",
+    "distance_px": 372.71034329623853,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 23,
+    "kind": "Yapay",
+    "distance_px": 887.7139178812057,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 24,
+    "kind": "Yapay",
+    "distance_px": 155.3962676514465,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 25,
+    "kind": "Yapay",
+    "distance_px": 281.1494264621573,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 26,
+    "kind": "Yapay",
+    "distance_px": 327.83227418910417,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 27,
+    "kind": "Yapay",
+    "distance_px": 834.92993718036,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 28,
+    "kind": "Yapay",
+    "distance_px": 430.08138764657093,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 29,
+    "kind": "Yapay",
+    "distance_px": 877.7522429478604,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.68973,
+    "event": "track_created",
+    "id": 30,
+    "kind": "Yapay",
+    "distance_px": 972.2571676259322,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 31,
+    "kind": "Yapay",
+    "distance_px": 506.0039525537325,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 32,
+    "kind": "Yapay",
+    "distance_px": 383.105729531679,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 33,
+    "kind": "Yapay",
+    "distance_px": 360.01111093964863,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 34,
+    "kind": "Yapay",
+    "distance_px": 285.4400112107621,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 35,
+    "kind": "Yapay",
+    "distance_px": 298.29683203145146,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 36,
+    "kind": "Yapay",
+    "distance_px": 306.4375956047169,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 37,
+    "kind": "Yapay",
+    "distance_px": 217.70622407271688,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 38,
+    "kind": "Yapay",
+    "distance_px": 105.47511554864494,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 39,
+    "kind": "Yapay",
+    "distance_px": 95.4148835350125,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 40,
+    "kind": "Yapay",
+    "distance_px": 153.56106277308712,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 41,
+    "kind": "Yapay",
+    "distance_px": 201.99999999999997,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 42,
+    "kind": "Yapay",
+    "distance_px": 100.22474744293447,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 43,
+    "kind": "Yapay",
+    "distance_px": 375.34117812997823,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 44,
+    "kind": "Yapay",
+    "distance_px": 206.52602741543257,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 45,
+    "kind": "Yapay",
+    "distance_px": 168.90825912311095,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 46,
+    "kind": "Yapay",
+    "distance_px": 285.8548582760139,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.7791371,
+    "event": "track_created",
+    "id": 47,
+    "kind": "Yapay",
+    "distance_px": 144.5856147754679,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.911718,
+    "event": "track_created",
+    "id": 48,
+    "kind": "Yapay",
+    "distance_px": 803.8836980558817,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.911718,
+    "event": "track_created",
+    "id": 49,
+    "kind": "Yapay",
+    "distance_px": 231.261756457915,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.911718,
+    "event": "track_created",
+    "id": 50,
+    "kind": "Yapay",
+    "distance_px": 166.82026255823962,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.911718,
+    "event": "track_created",
+    "id": 51,
+    "kind": "Yapay",
+    "distance_px": 78.43468620451031,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.911718,
+    "event": "track_created",
+    "id": 52,
+    "kind": "Yapay",
+    "distance_px": 331.78908963376114,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.911718,
+    "event": "track_created",
+    "id": 53,
+    "kind": "Yapay",
+    "distance_px": 83.6301381082203,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.9785779,
+    "event": "track_created",
+    "id": 54,
+    "kind": "Yapay",
+    "distance_px": 133.461604965623,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.9785779,
+    "event": "track_created",
+    "id": 55,
+    "kind": "Yapay",
+    "distance_px": 213.19005605327843,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.9785779,
+    "event": "track_created",
+    "id": 56,
+    "kind": "Yapay",
+    "distance_px": 92.45539465060976,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.9785779,
+    "event": "track_created",
+    "id": 57,
+    "kind": "Yapay",
+    "distance_px": 410.1865429289459,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.9785779,
+    "event": "track_created",
+    "id": 58,
+    "kind": "Yapay",
+    "distance_px": 391.8941183534144,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618991.9785779,
+    "event": "track_created",
+    "id": 59,
+    "kind": "Yapay",
+    "distance_px": 320.3622949099972,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.0785642,
+    "event": "track_created",
+    "id": 60,
+    "kind": "Yapay",
+    "distance_px": 618.2434795450737,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.0785642,
+    "event": "track_created",
+    "id": 61,
+    "kind": "Yapay",
+    "distance_px": 409.0586754977823,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.145089,
+    "event": "track_created",
+    "id": 62,
+    "kind": "Yapay",
+    "distance_px": 475.42927970414274,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.145089,
+    "event": "track_created",
+    "id": 63,
+    "kind": "Yapay",
+    "distance_px": 294.23290094753173,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.145089,
+    "event": "track_created",
+    "id": 64,
+    "kind": "Yapay",
+    "distance_px": 351.57360538015365,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.245586,
+    "event": "track_created",
+    "id": 65,
+    "kind": "Yapay",
+    "distance_px": 629.8396621363249,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.245586,
+    "event": "track_created",
+    "id": 66,
+    "kind": "Yapay",
+    "distance_px": 467.0524595802917,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.3824031,
+    "event": "track_created",
+    "id": 67,
+    "kind": "Yapay",
+    "distance_px": 328.67308986286054,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.446542,
+    "event": "track_created",
+    "id": 68,
+    "kind": "Yapay",
+    "distance_px": 679.2532664625177,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.546686,
+    "event": "track_created",
+    "id": 69,
+    "kind": "Yapay",
+    "distance_px": 718.0842568946906,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.546686,
+    "event": "track_created",
+    "id": 70,
+    "kind": "Yapay",
+    "distance_px": 245.9532475898621,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.748707,
+    "event": "track_created",
+    "id": 71,
+    "kind": "Yapay",
+    "distance_px": 428.4168530765334,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.748707,
+    "event": "track_created",
+    "id": 72,
+    "kind": "Yapay",
+    "distance_px": 112.64546151532248,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.748707,
+    "event": "track_created",
+    "id": 73,
+    "kind": "Yapay",
+    "distance_px": 75.53806987208503,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.817805,
+    "event": "track_created",
+    "id": 74,
+    "kind": "Yapay",
+    "distance_px": 226.9206909913682,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.817805,
+    "event": "track_created",
+    "id": 75,
+    "kind": "Yapay",
+    "distance_px": 305.3686296920494,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.946208,
+    "event": "track_created",
+    "id": 76,
+    "kind": "Yapay",
+    "distance_px": 525.6434152541055,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.946208,
+    "event": "track_created",
+    "id": 77,
+    "kind": "Yapay",
+    "distance_px": 434.13477170113896,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618992.946208,
+    "event": "track_created",
+    "id": 78,
+    "kind": "Yapay",
+    "distance_px": 172.35138525698017,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.2138119,
+    "event": "track_created",
+    "id": 79,
+    "kind": "Yapay",
+    "distance_px": 864.4003701989027,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.2138119,
+    "event": "track_created",
+    "id": 80,
+    "kind": "Yapay",
+    "distance_px": 181.4662503056698,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.281379,
+    "event": "track_created",
+    "id": 81,
+    "kind": "Yapay",
+    "distance_px": 429.3553306994103,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.281379,
+    "event": "zone_entry",
+    "id": 32,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618993.3545358,
+    "event": "track_created",
+    "id": 82,
+    "kind": "Yapay",
+    "distance_px": 1026.4253504273947,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.3545358,
+    "event": "track_created",
+    "id": 83,
+    "kind": "Yapay",
+    "distance_px": 653.0620184944154,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.3545358,
+    "event": "track_created",
+    "id": 84,
+    "kind": "Yapay",
+    "distance_px": 536.2107794515139,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.3545358,
+    "event": "zone_entry",
+    "id": 35,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618993.3545358,
+    "event": "track_created",
+    "id": 85,
+    "kind": "Yapay",
+    "distance_px": 324.64904127380385,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.3545358,
+    "event": "track_created",
+    "id": 86,
+    "kind": "Yapay",
+    "distance_px": 695.9346233663044,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.3545358,
+    "event": "track_created",
+    "id": 87,
+    "kind": "Yapay",
+    "distance_px": 496.41212716854534,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.3545358,
+    "event": "track_created",
+    "id": 88,
+    "kind": "Yapay",
+    "distance_px": 409.82557265256156,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.3545358,
+    "event": "track_created",
+    "id": 89,
+    "kind": "Yapay",
+    "distance_px": 481.3003220443552,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.4537148,
+    "event": "track_created",
+    "id": 90,
+    "kind": "Yapay",
+    "distance_px": 756.3398706930635,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.4537148,
+    "event": "track_created",
+    "id": 91,
+    "kind": "Yapay",
+    "distance_px": 461.5463140357639,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.4537148,
+    "event": "track_created",
+    "id": 92,
+    "kind": "Yapay",
+    "distance_px": 635.324326623812,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.4537148,
+    "event": "track_created",
+    "id": 93,
+    "kind": "Yapay",
+    "distance_px": 794.8968486539623,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.554293,
+    "event": "track_created",
+    "id": 94,
+    "kind": "Yapay",
+    "distance_px": 585.533944361896,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.554293,
+    "event": "track_created",
+    "id": 95,
+    "kind": "Yapay",
+    "distance_px": 747.7165238243703,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.554293,
+    "event": "track_created",
+    "id": 96,
+    "kind": "Yapay",
+    "distance_px": 577.9143535161589,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.554293,
+    "event": "track_created",
+    "id": 97,
+    "kind": "Yapay",
+    "distance_px": 228.87769659798656,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.554293,
+    "event": "track_created",
+    "id": 98,
+    "kind": "Yapay",
+    "distance_px": 180.40509970618902,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.554293,
+    "event": "track_created",
+    "id": 99,
+    "kind": "Yapay",
+    "distance_px": 886.3238685717541,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.554293,
+    "event": "track_created",
+    "id": 100,
+    "kind": "Yapay",
+    "distance_px": 798.6300770694778,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.647552,
+    "event": "track_created",
+    "id": 101,
+    "kind": "Yapay",
+    "distance_px": 210.00952359357422,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.647552,
+    "event": "track_created",
+    "id": 102,
+    "kind": "Yapay",
+    "distance_px": 995.5425656394607,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.7190452,
+    "event": "track_created",
+    "id": 103,
+    "kind": "Yapay",
+    "distance_px": 1068.824588040526,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.7190452,
+    "event": "track_created",
+    "id": 104,
+    "kind": "Yapay",
+    "distance_px": 667.9378713622997,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.7190452,
+    "event": "track_created",
+    "id": 105,
+    "kind": "Yapay",
+    "distance_px": 448.0044642634714,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.7190452,
+    "event": "track_created",
+    "id": 106,
+    "kind": "Yapay",
+    "distance_px": 189.2326610286924,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.7190452,
+    "event": "track_created",
+    "id": 107,
+    "kind": "Yapay",
+    "distance_px": 283.0282671395209,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 108,
+    "kind": "Yapay",
+    "distance_px": 553.8781454435623,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 109,
+    "kind": "Yapay",
+    "distance_px": 406.0751162038866,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 110,
+    "kind": "Yapay",
+    "distance_px": 392.2269751049767,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "zone_entry",
+    "id": 66,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 111,
+    "kind": "Yapay",
+    "distance_px": 799.3403530411811,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 112,
+    "kind": "Yapay",
+    "distance_px": 768.4269646492111,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 113,
+    "kind": "Yapay",
+    "distance_px": 151.82226450688978,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 114,
+    "kind": "Yapay",
+    "distance_px": 620.0532235219813,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "zone_entry",
+    "id": 92,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 115,
+    "kind": "Yapay",
+    "distance_px": 185.6906028855526,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 116,
+    "kind": "Yapay",
+    "distance_px": 375.4743666350607,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 117,
+    "kind": "Yapay",
+    "distance_px": 488.3461886817588,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 118,
+    "kind": "Yapay",
+    "distance_px": 237.69307941124413,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 119,
+    "kind": "Yapay",
+    "distance_px": 771.0006485081578,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.820986,
+    "event": "track_created",
+    "id": 120,
+    "kind": "Yapay",
+    "distance_px": 591.7541719329066,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 121,
+    "kind": "Yapay",
+    "distance_px": 433.0138565912181,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 122,
+    "kind": "Yapay",
+    "distance_px": 807.0501843132184,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 123,
+    "kind": "Yapay",
+    "distance_px": 420.6376112522512,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 124,
+    "kind": "Yapay",
+    "distance_px": 408.70527278223364,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 125,
+    "kind": "Yapay",
+    "distance_px": 617.1563821269291,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 126,
+    "kind": "Yapay",
+    "distance_px": 455.8969181733958,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 127,
+    "kind": "Yapay",
+    "distance_px": 542.4407801778918,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 128,
+    "kind": "Yapay",
+    "distance_px": 375.9414848084739,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 129,
+    "kind": "Yapay",
+    "distance_px": 688.5295926828417,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 130,
+    "kind": "Yapay",
+    "distance_px": 579.6869845011186,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 131,
+    "kind": "Yapay",
+    "distance_px": 568.3396871590088,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.9139059,
+    "event": "track_created",
+    "id": 132,
+    "kind": "Yapay",
+    "distance_px": 912.8165204464696,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 133,
+    "kind": "Yapay",
+    "distance_px": 995.2336409105151,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 134,
+    "kind": "Yapay",
+    "distance_px": 681.1549016193013,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 135,
+    "kind": "Yapay",
+    "distance_px": 735.3944519779844,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 136,
+    "kind": "Yapay",
+    "distance_px": 636.3976744143555,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 137,
+    "kind": "Yapay",
+    "distance_px": 419.88808032617453,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 138,
+    "kind": "Yapay",
+    "distance_px": 697.3105477475585,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 139,
+    "kind": "Yapay",
+    "distance_px": 600.1816391726758,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 140,
+    "kind": "Yapay",
+    "distance_px": 754.0450914898922,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 141,
+    "kind": "Yapay",
+    "distance_px": 651.9946318797417,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "zone_entry",
+    "id": 131,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 142,
+    "kind": "Yapay",
+    "distance_px": 308.7069808086626,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 143,
+    "kind": "Yapay",
+    "distance_px": 579.3867447569024,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618993.985897,
+    "event": "track_created",
+    "id": 144,
+    "kind": "Yapay",
+    "distance_px": 638.2382000475998,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.086993,
+    "event": "track_created",
+    "id": 145,
+    "kind": "Yapay",
+    "distance_px": 766.6159403508383,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.086993,
+    "event": "track_created",
+    "id": 146,
+    "kind": "Yapay",
+    "distance_px": 676.2913573305517,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.086993,
+    "event": "track_created",
+    "id": 147,
+    "kind": "Yapay",
+    "distance_px": 698.5678206158655,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.086993,
+    "event": "zone_entry",
+    "id": 120,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618994.086993,
+    "event": "track_created",
+    "id": 148,
+    "kind": "İnsan",
+    "distance_px": 594.0143095919492,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.086993,
+    "event": "track_created",
+    "id": 149,
+    "kind": "İnsan",
+    "distance_px": 490.90324912349075,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.18788,
+    "event": "track_created",
+    "id": 150,
+    "kind": "Yapay",
+    "distance_px": 503.8670459555774,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.18788,
+    "event": "track_created",
+    "id": 151,
+    "kind": "Yapay",
+    "distance_px": 192.0026041490063,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.18788,
+    "event": "track_created",
+    "id": 152,
+    "kind": "Yapay",
+    "distance_px": 599.7241032341454,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 153,
+    "kind": "Yapay",
+    "distance_px": 523.0774321264491,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 154,
+    "kind": "Yapay",
+    "distance_px": 988.8629834309705,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 155,
+    "kind": "Yapay",
+    "distance_px": 417.7427438029295,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "zone_entry",
+    "id": 34,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 156,
+    "kind": "Yapay",
+    "distance_px": 592.3250796648746,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 157,
+    "kind": "Yapay",
+    "distance_px": 69.72087205421343,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 158,
+    "kind": "Yapay",
+    "distance_px": 897.7221173614919,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 159,
+    "kind": "Yapay",
+    "distance_px": 676.009615316232,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 160,
+    "kind": "Yapay",
+    "distance_px": 823.910796142398,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 161,
+    "kind": "Yapay",
+    "distance_px": 882.4313004421365,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 162,
+    "kind": "Yapay",
+    "distance_px": 764.0170155173247,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.288682,
+    "event": "track_created",
+    "id": 163,
+    "kind": "Yapay",
+    "distance_px": 545.9102490336667,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.387527,
+    "event": "track_created",
+    "id": 164,
+    "kind": "Yapay",
+    "distance_px": 256.2752426591379,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.387527,
+    "event": "zone_entry",
+    "id": 144,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618994.387527,
+    "event": "track_created",
+    "id": 165,
+    "kind": "Yapay",
+    "distance_px": 797.2954283074749,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.387527,
+    "event": "track_created",
+    "id": 166,
+    "kind": "Yapay",
+    "distance_px": 525.7385281677575,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.387527,
+    "event": "track_created",
+    "id": 167,
+    "kind": "Yapay",
+    "distance_px": 1070.9491117695557,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.487191,
+    "event": "track_created",
+    "id": 168,
+    "kind": "Yapay",
+    "distance_px": 732.1154280576253,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.586637,
+    "event": "track_created",
+    "id": 169,
+    "kind": "Yapay",
+    "distance_px": 523.4739726099093,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.586637,
+    "event": "track_created",
+    "id": 170,
+    "kind": "Yapay",
+    "distance_px": 573.5895745217133,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.586637,
+    "event": "track_created",
+    "id": 171,
+    "kind": "Yapay",
+    "distance_px": 317.0394297244429,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.686812,
+    "event": "track_created",
+    "id": 172,
+    "kind": "Yapay",
+    "distance_px": 660.2802435330017,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.686812,
+    "event": "track_created",
+    "id": 173,
+    "kind": "Yapay",
+    "distance_px": 240.48284762119727,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.787992,
+    "event": "track_created",
+    "id": 174,
+    "kind": "Yapay",
+    "distance_px": 877.362524843636,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.787992,
+    "event": "track_created",
+    "id": 175,
+    "kind": "Yapay",
+    "distance_px": 821.9884427411373,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.787992,
+    "event": "zone_entry",
+    "id": 34,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618994.787992,
+    "event": "track_created",
+    "id": 176,
+    "kind": "Yapay",
+    "distance_px": 499.6248592694323,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.787992,
+    "event": "track_created",
+    "id": 177,
+    "kind": "Yapay",
+    "distance_px": 310.74265880306814,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.885684,
+    "event": "zone_entry",
+    "id": 143,
+    "kind": "İnsan"
+  },
+  {
+    "timestamp": 1764618994.981473,
+    "event": "track_created",
+    "id": 178,
+    "kind": "Yapay",
+    "distance_px": 400.9750615686716,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618994.981473,
+    "event": "track_created",
+    "id": 179,
+    "kind": "İnsan",
+    "distance_px": 275.1145216087294,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618995.080927,
+    "event": "track_created",
+    "id": 180,
+    "kind": "Yapay",
+    "distance_px": 399.4446144335908,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618995.080927,
+    "event": "track_created",
+    "id": 181,
+    "kind": "Yapay",
+    "distance_px": 109.04127658827184,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618995.182244,
+    "event": "track_created",
+    "id": 182,
+    "kind": "Yapay",
+    "distance_px": 98.71676655968834,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618995.3521101,
+    "event": "track_created",
+    "id": 183,
+    "kind": "İnsan",
+    "distance_px": 662.8815882191932,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618995.451175,
+    "event": "track_created",
+    "id": 184,
+    "kind": "Yapay",
+    "distance_px": 870.9586672167629,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618995.551051,
+    "event": "track_created",
+    "id": 185,
+    "kind": "Yapay",
+    "distance_px": 866.456000036932,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618995.551051,
+    "event": "track_created",
+    "id": 186,
+    "kind": "Yapay",
+    "distance_px": 246.61913956544413,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618995.752108,
+    "event": "track_created",
+    "id": 187,
+    "kind": "Yapay",
+    "distance_px": 822.5916362327056,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618995.95178,
+    "event": "track_created",
+    "id": 188,
+    "kind": "Yapay",
+    "distance_px": 225.88713996153032,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.064987,
+    "event": "track_created",
+    "id": 189,
+    "kind": "Yapay",
+    "distance_px": 131.48764200486676,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.166794,
+    "event": "track_created",
+    "id": 190,
+    "kind": "Yapay",
+    "distance_px": 1047.9856869251603,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.166794,
+    "event": "track_created",
+    "id": 191,
+    "kind": "Yapay",
+    "distance_px": 528.788237388087,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.166794,
+    "event": "track_created",
+    "id": 192,
+    "kind": "Yapay",
+    "distance_px": 546.1501625011202,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.166794,
+    "event": "track_created",
+    "id": 193,
+    "kind": "Yapay",
+    "distance_px": 813.7180101239004,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.166794,
+    "event": "track_created",
+    "id": 194,
+    "kind": "Yapay",
+    "distance_px": 205.7668583615933,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.166794,
+    "event": "track_created",
+    "id": 195,
+    "kind": "Yapay",
+    "distance_px": 268.2237871628838,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.250871,
+    "event": "track_created",
+    "id": 196,
+    "kind": "Yapay",
+    "distance_px": 868.1681864708013,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.250871,
+    "event": "zone_entry",
+    "id": 34,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618996.3563788,
+    "event": "track_created",
+    "id": 197,
+    "kind": "Yapay",
+    "distance_px": 939.7414538052475,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.3563788,
+    "event": "track_created",
+    "id": 198,
+    "kind": "Yapay",
+    "distance_px": 299.24738929521175,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.451201,
+    "event": "track_created",
+    "id": 199,
+    "kind": "Yapay",
+    "distance_px": 866.4554229733922,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.451201,
+    "event": "track_created",
+    "id": 200,
+    "kind": "Yapay",
+    "distance_px": 669.8992461557185,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.451201,
+    "event": "track_created",
+    "id": 201,
+    "kind": "Yapay",
+    "distance_px": 773.4810922058793,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.451201,
+    "event": "track_created",
+    "id": 202,
+    "kind": "Yapay",
+    "distance_px": 601.6319472900354,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.451201,
+    "event": "track_created",
+    "id": 203,
+    "kind": "Yapay",
+    "distance_px": 393.2085960403205,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.451201,
+    "event": "zone_entry",
+    "id": 63,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618996.451201,
+    "event": "track_created",
+    "id": 204,
+    "kind": "Yapay",
+    "distance_px": 420.609082165376,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.5488908,
+    "event": "track_created",
+    "id": 205,
+    "kind": "Yapay",
+    "distance_px": 967.4838499944069,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.5488908,
+    "event": "track_created",
+    "id": 206,
+    "kind": "Yapay",
+    "distance_px": 1013.3730803608314,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.5488908,
+    "event": "track_created",
+    "id": 207,
+    "kind": "Yapay",
+    "distance_px": 955.7332263764821,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.5488908,
+    "event": "zone_entry",
+    "id": 92,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618996.5488908,
+    "event": "track_created",
+    "id": 208,
+    "kind": "Yapay",
+    "distance_px": 318.65027851862925,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.5488908,
+    "event": "zone_entry",
+    "id": 152,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618996.5488908,
+    "event": "track_created",
+    "id": 209,
+    "kind": "Yapay",
+    "distance_px": 401.43866281164304,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.5488908,
+    "event": "track_created",
+    "id": 210,
+    "kind": "Yapay",
+    "distance_px": 447.0402666427265,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.5488908,
+    "event": "track_created",
+    "id": 211,
+    "kind": "Yapay",
+    "distance_px": 541.4545225593744,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.5488908,
+    "event": "track_created",
+    "id": 212,
+    "kind": "Yapay",
+    "distance_px": 531.2372351407607,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.6497228,
+    "event": "track_created",
+    "id": 213,
+    "kind": "Yapay",
+    "distance_px": 357.6045301726475,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.6497228,
+    "event": "track_created",
+    "id": 214,
+    "kind": "Yapay",
+    "distance_px": 769.4218608799727,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.751698,
+    "event": "track_created",
+    "id": 215,
+    "kind": "Yapay",
+    "distance_px": 332.48759375351136,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.751698,
+    "event": "track_created",
+    "id": 216,
+    "kind": "Yapay",
+    "distance_px": 329.97121086543297,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.751698,
+    "event": "track_created",
+    "id": 217,
+    "kind": "Yapay",
+    "distance_px": 351.051278305606,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.751698,
+    "event": "track_created",
+    "id": 218,
+    "kind": "Yapay",
+    "distance_px": 319.03761533712606,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.751698,
+    "event": "track_created",
+    "id": 219,
+    "kind": "Yapay",
+    "distance_px": 754.8436924291016,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.852164,
+    "event": "track_created",
+    "id": 220,
+    "kind": "Yapay",
+    "distance_px": 1014.2208832399381,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.852164,
+    "event": "track_created",
+    "id": 221,
+    "kind": "Yapay",
+    "distance_px": 149.21461054467824,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.852164,
+    "event": "track_created",
+    "id": 222,
+    "kind": "Yapay",
+    "distance_px": 758.3824892493234,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618996.952377,
+    "event": "track_created",
+    "id": 223,
+    "kind": "Yapay",
+    "distance_px": 250.00199999200007,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.056421,
+    "event": "zone_entry",
+    "id": 35,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618997.056421,
+    "event": "track_created",
+    "id": 224,
+    "kind": "Yapay",
+    "distance_px": 179.77764043395385,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.056421,
+    "event": "track_created",
+    "id": 225,
+    "kind": "Yapay",
+    "distance_px": 469.56362721147815,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.056421,
+    "event": "track_created",
+    "id": 226,
+    "kind": "Yapay",
+    "distance_px": 511.4733619652152,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.151953,
+    "event": "track_created",
+    "id": 227,
+    "kind": "Yapay",
+    "distance_px": 745.4193450669227,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.151953,
+    "event": "track_created",
+    "id": 228,
+    "kind": "Yapay",
+    "distance_px": 298.04194335697116,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.35668,
+    "event": "track_created",
+    "id": 229,
+    "kind": "Yapay",
+    "distance_px": 689.4243975955594,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.55567,
+    "event": "track_created",
+    "id": 230,
+    "kind": "Yapay",
+    "distance_px": 62.28964600958975,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.75562,
+    "event": "track_created",
+    "id": 231,
+    "kind": "Yapay",
+    "distance_px": 442.2216638745777,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.75562,
+    "event": "track_created",
+    "id": 232,
+    "kind": "Yapay",
+    "distance_px": 454.9120794175507,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.8576682,
+    "event": "track_created",
+    "id": 233,
+    "kind": "Yapay",
+    "distance_px": 627.9211733967886,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.9550998,
+    "event": "zone_entry",
+    "id": 66,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618997.9550998,
+    "event": "track_created",
+    "id": 234,
+    "kind": "Yapay",
+    "distance_px": 344.4706083252968,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.9550998,
+    "event": "track_created",
+    "id": 235,
+    "kind": "Yapay",
+    "distance_px": 142.42541907960108,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618997.9550998,
+    "event": "track_created",
+    "id": 236,
+    "kind": "Yapay",
+    "distance_px": 309.23292192132453,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.0552871,
+    "event": "track_created",
+    "id": 237,
+    "kind": "Yapay",
+    "distance_px": 628.0485650011472,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.0552871,
+    "event": "track_created",
+    "id": 238,
+    "kind": "Yapay",
+    "distance_px": 445.7723634322792,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.157242,
+    "event": "track_created",
+    "id": 239,
+    "kind": "Yapay",
+    "distance_px": 292.9334395387457,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.157242,
+    "event": "track_created",
+    "id": 240,
+    "kind": "İnsan",
+    "distance_px": 544.3537452796664,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.157242,
+    "event": "track_created",
+    "id": 241,
+    "kind": "İnsan",
+    "distance_px": 511.6756785308444,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.256903,
+    "event": "zone_entry",
+    "id": 232,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618998.256903,
+    "event": "track_created",
+    "id": 242,
+    "kind": "Yapay",
+    "distance_px": 753.9210834032962,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.256903,
+    "event": "track_created",
+    "id": 243,
+    "kind": "Yapay",
+    "distance_px": 554.0442220617413,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.256903,
+    "event": "track_created",
+    "id": 244,
+    "kind": "Yapay",
+    "distance_px": 468.1292556548886,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.256903,
+    "event": "track_created",
+    "id": 245,
+    "kind": "Yapay",
+    "distance_px": 596.8785471098789,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.3544462,
+    "event": "track_created",
+    "id": 246,
+    "kind": "Yapay",
+    "distance_px": 599.8541489395568,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.3544462,
+    "event": "track_created",
+    "id": 247,
+    "kind": "Yapay",
+    "distance_px": 595.2344076076247,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.456479,
+    "event": "track_created",
+    "id": 248,
+    "kind": "Yapay",
+    "distance_px": 615.8327695080865,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.456479,
+    "event": "track_created",
+    "id": 249,
+    "kind": "Yapay",
+    "distance_px": 610.4891481427005,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.551075,
+    "event": "track_created",
+    "id": 250,
+    "kind": "Yapay",
+    "distance_px": 347.17430780517157,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.551075,
+    "event": "track_created",
+    "id": 251,
+    "kind": "Yapay",
+    "distance_px": 401.1396265641179,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.551075,
+    "event": "track_created",
+    "id": 252,
+    "kind": "Yapay",
+    "distance_px": 899.1518225527878,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.6520371,
+    "event": "track_created",
+    "id": 253,
+    "kind": "Yapay",
+    "distance_px": 751.6787877810575,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.6520371,
+    "event": "track_created",
+    "id": 254,
+    "kind": "Yapay",
+    "distance_px": 908.6979696246714,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.6520371,
+    "event": "track_created",
+    "id": 255,
+    "kind": "Yapay",
+    "distance_px": 726.3229309336172,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.751738,
+    "event": "track_created",
+    "id": 256,
+    "kind": "Yapay",
+    "distance_px": 542.9152788419202,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.751738,
+    "event": "track_created",
+    "id": 257,
+    "kind": "Yapay",
+    "distance_px": 422.60619967056806,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.751738,
+    "event": "track_created",
+    "id": 258,
+    "kind": "Yapay",
+    "distance_px": 786.897706185499,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.751738,
+    "event": "track_created",
+    "id": 259,
+    "kind": "Yapay",
+    "distance_px": 455.8464653806147,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.852149,
+    "event": "track_created",
+    "id": 260,
+    "kind": "Yapay",
+    "distance_px": 439.62029070551324,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.852149,
+    "event": "track_created",
+    "id": 261,
+    "kind": "Yapay",
+    "distance_px": 493.1733974982836,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.953853,
+    "event": "track_created",
+    "id": 262,
+    "kind": "Yapay",
+    "distance_px": 386.9082578596637,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.953853,
+    "event": "track_created",
+    "id": 263,
+    "kind": "Yapay",
+    "distance_px": 447.88056443654705,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.953853,
+    "event": "track_created",
+    "id": 264,
+    "kind": "İnsan",
+    "distance_px": 209.5041765693467,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.953853,
+    "event": "track_created",
+    "id": 265,
+    "kind": "Yapay",
+    "distance_px": 481.3314866077223,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618998.953853,
+    "event": "track_created",
+    "id": 266,
+    "kind": "Yapay",
+    "distance_px": 969.6767502626841,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.054034,
+    "event": "track_created",
+    "id": 267,
+    "kind": "Yapay",
+    "distance_px": 306.88760157425713,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.054034,
+    "event": "track_created",
+    "id": 268,
+    "kind": "Yapay",
+    "distance_px": 847.5529481985182,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.054034,
+    "event": "track_created",
+    "id": 269,
+    "kind": "Yapay",
+    "distance_px": 1014.4205242403173,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.054034,
+    "event": "track_created",
+    "id": 270,
+    "kind": "Yapay",
+    "distance_px": 1081.6284019939565,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.1562188,
+    "event": "track_created",
+    "id": 271,
+    "kind": "Yapay",
+    "distance_px": 1020.4298114030186,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.1562188,
+    "event": "zone_entry",
+    "id": 66,
+    "kind": "İnsan"
+  },
+  {
+    "timestamp": 1764618999.1562188,
+    "event": "track_created",
+    "id": 272,
+    "kind": "Yapay",
+    "distance_px": 935.0358281905565,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.1562188,
+    "event": "track_created",
+    "id": 273,
+    "kind": "Yapay",
+    "distance_px": 349.463875100131,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.1562188,
+    "event": "track_created",
+    "id": 274,
+    "kind": "Yapay",
+    "distance_px": 831.66880427247,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.1562188,
+    "event": "track_created",
+    "id": 275,
+    "kind": "Yapay",
+    "distance_px": 486.07921165176367,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.1562188,
+    "event": "track_created",
+    "id": 276,
+    "kind": "Yapay",
+    "distance_px": 906.6603553701906,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.1562188,
+    "event": "track_created",
+    "id": 277,
+    "kind": "Yapay",
+    "distance_px": 850.1205796826707,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.257299,
+    "event": "track_created",
+    "id": 278,
+    "kind": "Yapay",
+    "distance_px": 1063.7222381806257,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.257299,
+    "event": "track_created",
+    "id": 279,
+    "kind": "Yapay",
+    "distance_px": 713.9614835549604,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.257299,
+    "event": "zone_entry",
+    "id": 202,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764618999.257299,
+    "event": "track_created",
+    "id": 280,
+    "kind": "Yapay",
+    "distance_px": 140.86873322352267,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.3570151,
+    "event": "track_created",
+    "id": 281,
+    "kind": "Yapay",
+    "distance_px": 589.0551756839083,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.3570151,
+    "event": "track_created",
+    "id": 282,
+    "kind": "Yapay",
+    "distance_px": 339.32432862970495,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.3570151,
+    "event": "track_created",
+    "id": 283,
+    "kind": "Yapay",
+    "distance_px": 447.800178651148,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.45486,
+    "event": "track_created",
+    "id": 284,
+    "kind": "Yapay",
+    "distance_px": 721.0693447928569,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.45486,
+    "event": "track_created",
+    "id": 285,
+    "kind": "Yapay",
+    "distance_px": 402.8523302650737,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.45486,
+    "event": "track_created",
+    "id": 286,
+    "kind": "Yapay",
+    "distance_px": 766.6896373370388,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.45486,
+    "event": "track_created",
+    "id": 287,
+    "kind": "Yapay",
+    "distance_px": 846.4520069088384,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.45486,
+    "event": "track_created",
+    "id": 288,
+    "kind": "Yapay",
+    "distance_px": 298.08220342717544,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.45486,
+    "event": "track_created",
+    "id": 289,
+    "kind": "Yapay",
+    "distance_px": 616.0073051514893,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.752094,
+    "event": "track_created",
+    "id": 290,
+    "kind": "Yapay",
+    "distance_px": 944.5448639424176,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.752094,
+    "event": "track_created",
+    "id": 291,
+    "kind": "Yapay",
+    "distance_px": 362.24991373359916,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.752094,
+    "event": "track_created",
+    "id": 292,
+    "kind": "Yapay",
+    "distance_px": 431.60166820808286,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.854039,
+    "event": "track_created",
+    "id": 293,
+    "kind": "Yapay",
+    "distance_px": 669.639455229454,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764618999.854039,
+    "event": "track_created",
+    "id": 294,
+    "kind": "Yapay",
+    "distance_px": 381.1469532870491,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619000.053885,
+    "event": "zone_entry",
+    "id": 234,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619000.152302,
+    "event": "track_created",
+    "id": 295,
+    "kind": "Yapay",
+    "distance_px": 455.2812317677943,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619000.4537852,
+    "event": "track_created",
+    "id": 296,
+    "kind": "Yapay",
+    "distance_px": 591.6299519125109,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619000.4537852,
+    "event": "track_created",
+    "id": 297,
+    "kind": "Yapay",
+    "distance_px": 556.3919481804171,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619000.752848,
+    "event": "track_created",
+    "id": 298,
+    "kind": "Yapay",
+    "distance_px": 126.65701717630967,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619000.85494,
+    "event": "track_created",
+    "id": 299,
+    "kind": "Yapay",
+    "distance_px": 710.1274533490449,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619000.951655,
+    "event": "track_created",
+    "id": 300,
+    "kind": "Yapay",
+    "distance_px": 272.47018185482244,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619001.052268,
+    "event": "zone_entry",
+    "id": 155,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619001.152232,
+    "event": "zone_entry",
+    "id": 297,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619001.152232,
+    "event": "track_created",
+    "id": 301,
+    "kind": "Yapay",
+    "distance_px": 393.68642343875666,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619001.256064,
+    "event": "track_created",
+    "id": 302,
+    "kind": "Yapay",
+    "distance_px": 514.4706016868213,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619001.4576042,
+    "event": "track_created",
+    "id": 303,
+    "kind": "Yapay",
+    "distance_px": 592.9755475565581,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619001.4576042,
+    "event": "track_created",
+    "id": 304,
+    "kind": "Yapay",
+    "distance_px": 367.0871831050493,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619001.4576042,
+    "event": "track_created",
+    "id": 305,
+    "kind": "Yapay",
+    "distance_px": 487.79708896220365,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619001.557765,
+    "event": "track_created",
+    "id": 306,
+    "kind": "Yapay",
+    "distance_px": 682.5847932674739,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619001.557765,
+    "event": "zone_entry",
+    "id": 291,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619001.557765,
+    "event": "zone_entry",
+    "id": 303,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619001.557765,
+    "event": "track_created",
+    "id": 307,
+    "kind": "Yapay",
+    "distance_px": 367.1103376370652,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619001.856715,
+    "event": "zone_entry",
+    "id": 293,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619001.856715,
+    "event": "track_created",
+    "id": 308,
+    "kind": "Yapay",
+    "distance_px": 485.33802653408475,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619002.322326,
+    "event": "track_created",
+    "id": 309,
+    "kind": "Yapay",
+    "distance_px": 247.5520147362974,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619002.524767,
+    "event": "track_created",
+    "id": 310,
+    "kind": "Yapay",
+    "distance_px": 388.8971586422303,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619002.625908,
+    "event": "track_created",
+    "id": 311,
+    "kind": "Yapay",
+    "distance_px": 432.41184072594496,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619002.734064,
+    "event": "track_created",
+    "id": 312,
+    "kind": "Yapay",
+    "distance_px": 103.94710193170371,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619003.360131,
+    "event": "track_created",
+    "id": 313,
+    "kind": "Yapay",
+    "distance_px": 406.03694413193483,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.3552692,
+    "event": "track_created",
+    "id": 314,
+    "kind": "Yapay",
+    "distance_px": 435.2217825431075,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.4214149,
+    "event": "track_created",
+    "id": 315,
+    "kind": "Yapay",
+    "distance_px": 929.6924222558771,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.486561,
+    "event": "track_created",
+    "id": 316,
+    "kind": "Yapay",
+    "distance_px": 824.0006067958931,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.553748,
+    "event": "track_created",
+    "id": 317,
+    "kind": "Yapay",
+    "distance_px": 734.5399921039017,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.553748,
+    "event": "track_created",
+    "id": 318,
+    "kind": "Yapay",
+    "distance_px": 745.9504004959043,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.553748,
+    "event": "track_created",
+    "id": 319,
+    "kind": "Yapay",
+    "distance_px": 580.2792431235155,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.620995,
+    "event": "track_created",
+    "id": 320,
+    "kind": "Yapay",
+    "distance_px": 807.3128266044087,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.620995,
+    "event": "track_created",
+    "id": 321,
+    "kind": "Yapay",
+    "distance_px": 1071.272607696099,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.620995,
+    "event": "track_created",
+    "id": 322,
+    "kind": "Yapay",
+    "distance_px": 974.0574931696794,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.620995,
+    "event": "track_created",
+    "id": 323,
+    "kind": "Yapay",
+    "distance_px": 596.8123658236314,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.6869729,
+    "event": "track_created",
+    "id": 324,
+    "kind": "Yapay",
+    "distance_px": 837.0041815905103,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.6869729,
+    "event": "track_created",
+    "id": 325,
+    "kind": "Yapay",
+    "distance_px": 446.4314057052887,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.755319,
+    "event": "track_created",
+    "id": 326,
+    "kind": "Yapay",
+    "distance_px": 702.2485315043385,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.755319,
+    "event": "track_created",
+    "id": 327,
+    "kind": "Yapay",
+    "distance_px": 848.163309746419,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.755319,
+    "event": "track_created",
+    "id": 328,
+    "kind": "Yapay",
+    "distance_px": 375.18128951215033,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.825695,
+    "event": "track_created",
+    "id": 329,
+    "kind": "Yapay",
+    "distance_px": 517.0116052856067,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.923275,
+    "event": "track_created",
+    "id": 330,
+    "kind": "Yapay",
+    "distance_px": 170.2997357602178,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619004.987446,
+    "event": "zone_entry",
+    "id": 328,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619005.1220522,
+    "event": "track_created",
+    "id": 331,
+    "kind": "Yapay",
+    "distance_px": 292.85662020859286,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619005.223306,
+    "event": "track_created",
+    "id": 332,
+    "kind": "Yapay",
+    "distance_px": 622.9285673333661,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619005.290115,
+    "event": "track_created",
+    "id": 333,
+    "kind": "Yapay",
+    "distance_px": 261.9637379485947,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619005.453919,
+    "event": "zone_entry",
+    "id": 194,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619005.552803,
+    "event": "track_created",
+    "id": 334,
+    "kind": "Yapay",
+    "distance_px": 1015.1970252123476,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619005.653805,
+    "event": "track_created",
+    "id": 335,
+    "kind": "Yapay",
+    "distance_px": 550.6841199816823,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619005.653805,
+    "event": "track_created",
+    "id": 336,
+    "kind": "Yapay",
+    "distance_px": 100.00499987500625,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619005.653805,
+    "event": "track_created",
+    "id": 337,
+    "kind": "Yapay",
+    "distance_px": 930.3338110592348,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619005.7202392,
+    "event": "track_created",
+    "id": 338,
+    "kind": "Yapay",
+    "distance_px": 190.06577808748213,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.1253572,
+    "event": "zone_entry",
+    "id": 328,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619006.1881468,
+    "event": "zone_entry",
+    "id": 331,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619006.621398,
+    "event": "track_created",
+    "id": 339,
+    "kind": "Yapay",
+    "distance_px": 510.6162942954328,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.692671,
+    "event": "track_created",
+    "id": 340,
+    "kind": "Yapay",
+    "distance_px": 270.97785887411544,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.757779,
+    "event": "track_created",
+    "id": 341,
+    "kind": "Yapay",
+    "distance_px": 474.38381085361664,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.757779,
+    "event": "track_created",
+    "id": 342,
+    "kind": "Yapay",
+    "distance_px": 727.5231955065075,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.821456,
+    "event": "track_created",
+    "id": 343,
+    "kind": "Yapay",
+    "distance_px": 699.1380407330157,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.821456,
+    "event": "track_created",
+    "id": 344,
+    "kind": "Yapay",
+    "distance_px": 461.96320199773487,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.821456,
+    "event": "track_created",
+    "id": 345,
+    "kind": "Yapay",
+    "distance_px": 269.14122686797725,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.821456,
+    "event": "track_created",
+    "id": 346,
+    "kind": "Yapay",
+    "distance_px": 438.80291703679455,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.889812,
+    "event": "track_created",
+    "id": 347,
+    "kind": "Yapay",
+    "distance_px": 724.5550358668415,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.889812,
+    "event": "track_created",
+    "id": 348,
+    "kind": "Yapay",
+    "distance_px": 431.01972112653965,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.889812,
+    "event": "track_created",
+    "id": 349,
+    "kind": "Yapay",
+    "distance_px": 153.05554547287727,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.889812,
+    "event": "track_created",
+    "id": 350,
+    "kind": "Yapay",
+    "distance_px": 539.5294245914675,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.9879649,
+    "event": "track_created",
+    "id": 351,
+    "kind": "Yapay",
+    "distance_px": 163.17475294910057,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.9879649,
+    "event": "track_created",
+    "id": 352,
+    "kind": "Yapay",
+    "distance_px": 761.9160058694135,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.9879649,
+    "event": "track_created",
+    "id": 353,
+    "kind": "Yapay",
+    "distance_px": 408.1874569361484,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619006.9879649,
+    "event": "track_created",
+    "id": 354,
+    "kind": "Yapay",
+    "distance_px": 210.95023109728984,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.055511,
+    "event": "track_created",
+    "id": 355,
+    "kind": "Yapay",
+    "distance_px": 725.1682563377964,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.055511,
+    "event": "track_created",
+    "id": 356,
+    "kind": "Yapay",
+    "distance_px": 799.7662158406043,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.055511,
+    "event": "track_created",
+    "id": 357,
+    "kind": "Yapay",
+    "distance_px": 90.19977827023746,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.055511,
+    "event": "track_created",
+    "id": 358,
+    "kind": "Yapay",
+    "distance_px": 193.82982226685343,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.123355,
+    "event": "track_created",
+    "id": 359,
+    "kind": "Yapay",
+    "distance_px": 707.0077793065647,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.123355,
+    "event": "track_created",
+    "id": 360,
+    "kind": "Yapay",
+    "distance_px": 253.31403435261933,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.1890612,
+    "event": "track_created",
+    "id": 361,
+    "kind": "Yapay",
+    "distance_px": 632.2665577112236,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.257955,
+    "event": "track_created",
+    "id": 362,
+    "kind": "Yapay",
+    "distance_px": 105.4229576515476,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.257955,
+    "event": "track_created",
+    "id": 363,
+    "kind": "Yapay",
+    "distance_px": 679.5012877103325,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.3884952,
+    "event": "zone_entry",
+    "id": 345,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619007.3884952,
+    "event": "track_created",
+    "id": 364,
+    "kind": "Yapay",
+    "distance_px": 319.6779629564728,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.459975,
+    "event": "track_created",
+    "id": 365,
+    "kind": "Yapay",
+    "distance_px": 331.6941362158819,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.5236008,
+    "event": "track_created",
+    "id": 366,
+    "kind": "Yapay",
+    "distance_px": 282.0815484926301,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.5236008,
+    "event": "track_created",
+    "id": 367,
+    "kind": "Yapay",
+    "distance_px": 415.9146547069483,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.655842,
+    "event": "track_created",
+    "id": 368,
+    "kind": "Yapay",
+    "distance_px": 426.61692418374594,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.755575,
+    "event": "track_created",
+    "id": 369,
+    "kind": "Yapay",
+    "distance_px": 586.1953599270469,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.823374,
+    "event": "track_created",
+    "id": 370,
+    "kind": "Yapay",
+    "distance_px": 548.3356636222014,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.823374,
+    "event": "track_created",
+    "id": 371,
+    "kind": "Yapay",
+    "distance_px": 445.7016939613311,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619007.8894799,
+    "event": "zone_entry",
+    "id": 345,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619007.954165,
+    "event": "track_created",
+    "id": 372,
+    "kind": "Yapay",
+    "distance_px": 506.08003319633156,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619008.024995,
+    "event": "track_created",
+    "id": 373,
+    "kind": "Yapay",
+    "distance_px": 281.2578887782528,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619008.089522,
+    "event": "track_created",
+    "id": 374,
+    "kind": "Yapay",
+    "distance_px": 434.83905068427333,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619008.289016,
+    "event": "track_created",
+    "id": 375,
+    "kind": "Yapay",
+    "distance_px": 539.4534270907916,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619008.4231439,
+    "event": "track_created",
+    "id": 376,
+    "kind": "Yapay",
+    "distance_px": 1033.1195477775068,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619008.557557,
+    "event": "track_created",
+    "id": 377,
+    "kind": "Yapay",
+    "distance_px": 264.85090145211893,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619008.824557,
+    "event": "track_created",
+    "id": 378,
+    "kind": "Yapay",
+    "distance_px": 167.0,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619009.02653,
+    "event": "track_created",
+    "id": 379,
+    "kind": "Yapay",
+    "distance_px": 234.104677441524,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619009.0917618,
+    "event": "track_created",
+    "id": 380,
+    "kind": "Yapay",
+    "distance_px": 198.1161275615895,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619009.889966,
+    "event": "track_created",
+    "id": 381,
+    "kind": "Yapay",
+    "distance_px": 167.70509831248424,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.0261729,
+    "event": "track_created",
+    "id": 382,
+    "kind": "Yapay",
+    "distance_px": 440.47701415624397,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.091022,
+    "event": "track_created",
+    "id": 383,
+    "kind": "Yapay",
+    "distance_px": 43.139309220245984,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.225476,
+    "event": "track_created",
+    "id": 384,
+    "kind": "Yapay",
+    "distance_px": 267.0599183703912,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.2933388,
+    "event": "track_created",
+    "id": 385,
+    "kind": "Yapay",
+    "distance_px": 496.2710952695109,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.3589242,
+    "event": "track_created",
+    "id": 386,
+    "kind": "Yapay",
+    "distance_px": 510.8130773580489,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.3589242,
+    "event": "track_created",
+    "id": 387,
+    "kind": "Yapay",
+    "distance_px": 491.9451188903088,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.492512,
+    "event": "track_created",
+    "id": 388,
+    "kind": "Yapay",
+    "distance_px": 627.2136796977566,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.559912,
+    "event": "track_created",
+    "id": 389,
+    "kind": "Yapay",
+    "distance_px": 445.92600283006595,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.559912,
+    "event": "track_created",
+    "id": 390,
+    "kind": "Yapay",
+    "distance_px": 646.0975158596418,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.559912,
+    "event": "track_created",
+    "id": 391,
+    "kind": "Yapay",
+    "distance_px": 745.8371135844609,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.627027,
+    "event": "track_created",
+    "id": 392,
+    "kind": "Yapay",
+    "distance_px": 409.1576713199937,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.627027,
+    "event": "track_created",
+    "id": 393,
+    "kind": "Yapay",
+    "distance_px": 536.0195891942756,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.689402,
+    "event": "track_created",
+    "id": 394,
+    "kind": "Yapay",
+    "distance_px": 360.18051030004386,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.755002,
+    "event": "track_created",
+    "id": 395,
+    "kind": "Yapay",
+    "distance_px": 261.457453517776,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.755002,
+    "event": "track_created",
+    "id": 396,
+    "kind": "Yapay",
+    "distance_px": 813.2945345937104,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.822442,
+    "event": "track_created",
+    "id": 397,
+    "kind": "Yapay",
+    "distance_px": 613.6815134905075,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.822442,
+    "event": "track_created",
+    "id": 398,
+    "kind": "Yapay",
+    "distance_px": 452.31183933211383,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.822442,
+    "event": "track_created",
+    "id": 399,
+    "kind": "Yapay",
+    "distance_px": 893.6095344164586,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.888562,
+    "event": "track_created",
+    "id": 400,
+    "kind": "Yapay",
+    "distance_px": 503.83529054642446,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619010.888562,
+    "event": "zone_entry",
+    "id": 386,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619010.888562,
+    "event": "track_created",
+    "id": 401,
+    "kind": "Yapay",
+    "distance_px": 793.0832238800666,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.0229812,
+    "event": "track_created",
+    "id": 402,
+    "kind": "Yapay",
+    "distance_px": 134.48048185517482,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.0229812,
+    "event": "track_created",
+    "id": 403,
+    "kind": "Yapay",
+    "distance_px": 751.8809746229784,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.0229812,
+    "event": "track_created",
+    "id": 404,
+    "kind": "Yapay",
+    "distance_px": 907.6370419942104,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.091008,
+    "event": "track_created",
+    "id": 405,
+    "kind": "Yapay",
+    "distance_px": 547.3910850571098,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.228001,
+    "event": "track_created",
+    "id": 406,
+    "kind": "Yapay",
+    "distance_px": 453.9647563412825,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.228001,
+    "event": "track_created",
+    "id": 407,
+    "kind": "Yapay",
+    "distance_px": 802.0879004198979,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.293708,
+    "event": "track_created",
+    "id": 408,
+    "kind": "Yapay",
+    "distance_px": 784.4182557794024,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.293708,
+    "event": "track_created",
+    "id": 409,
+    "kind": "Yapay",
+    "distance_px": 707.4418704034983,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.357971,
+    "event": "track_created",
+    "id": 410,
+    "kind": "Yapay",
+    "distance_px": 233.34309503390068,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.444167,
+    "event": "track_created",
+    "id": 411,
+    "kind": "Yapay",
+    "distance_px": 275.11633902769205,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.444167,
+    "event": "track_created",
+    "id": 412,
+    "kind": "Yapay",
+    "distance_px": 763.0419385590809,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.54543,
+    "event": "zone_entry",
+    "id": 386,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619011.54543,
+    "event": "track_created",
+    "id": 413,
+    "kind": "Yapay",
+    "distance_px": 1013.0162881217657,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.62624,
+    "event": "track_created",
+    "id": 414,
+    "kind": "Yapay",
+    "distance_px": 741.4283512248503,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.62624,
+    "event": "track_created",
+    "id": 415,
+    "kind": "Yapay",
+    "distance_px": 838.238629508328,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.723157,
+    "event": "track_created",
+    "id": 416,
+    "kind": "Yapay",
+    "distance_px": 455.9517518334588,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.723157,
+    "event": "track_created",
+    "id": 417,
+    "kind": "Yapay",
+    "distance_px": 204.215572373901,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.857436,
+    "event": "track_created",
+    "id": 418,
+    "kind": "Yapay",
+    "distance_px": 721.9646805765501,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.857436,
+    "event": "zone_entry",
+    "id": 194,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619011.857436,
+    "event": "track_created",
+    "id": 419,
+    "kind": "Yapay",
+    "distance_px": 212.6593520163174,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.857436,
+    "event": "track_created",
+    "id": 420,
+    "kind": "Yapay",
+    "distance_px": 935.4811596178729,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.857436,
+    "event": "track_created",
+    "id": 421,
+    "kind": "Yapay",
+    "distance_px": 834.748465107903,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619011.989816,
+    "event": "track_created",
+    "id": 422,
+    "kind": "Yapay",
+    "distance_px": 912.6357433280815,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.1235552,
+    "event": "track_created",
+    "id": 423,
+    "kind": "Yapay",
+    "distance_px": 672.1108539519356,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.1235552,
+    "event": "track_created",
+    "id": 424,
+    "kind": "Yapay",
+    "distance_px": 252.28753437298482,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.1235552,
+    "event": "track_created",
+    "id": 425,
+    "kind": "Yapay",
+    "distance_px": 801.6208580120654,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.1235552,
+    "event": "track_created",
+    "id": 426,
+    "kind": "Yapay",
+    "distance_px": 481.70530410199973,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.1905432,
+    "event": "track_created",
+    "id": 427,
+    "kind": "Yapay",
+    "distance_px": 600.9068147391906,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.1905432,
+    "event": "track_created",
+    "id": 428,
+    "kind": "Yapay",
+    "distance_px": 145.27904184706065,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.2576241,
+    "event": "track_created",
+    "id": 429,
+    "kind": "Yapay",
+    "distance_px": 649.465164577747,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.2576241,
+    "event": "track_created",
+    "id": 430,
+    "kind": "Yapay",
+    "distance_px": 571.2731395751073,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.323643,
+    "event": "zone_entry",
+    "id": 430,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619012.323643,
+    "event": "track_created",
+    "id": 431,
+    "kind": "Yapay",
+    "distance_px": 164.92422502470643,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.323643,
+    "event": "track_created",
+    "id": 432,
+    "kind": "Yapay",
+    "distance_px": 338.9926252885157,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.3899908,
+    "event": "track_created",
+    "id": 433,
+    "kind": "Yapay",
+    "distance_px": 330.9743192454666,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.3899908,
+    "event": "track_created",
+    "id": 434,
+    "kind": "Yapay",
+    "distance_px": 202.88173895153798,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.456531,
+    "event": "zone_entry",
+    "id": 430,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619012.456531,
+    "event": "track_created",
+    "id": 435,
+    "kind": "Yapay",
+    "distance_px": 304.6079447420897,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.456531,
+    "event": "track_created",
+    "id": 436,
+    "kind": "Yapay",
+    "distance_px": 318.14776441144454,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.523196,
+    "event": "track_created",
+    "id": 437,
+    "kind": "Yapay",
+    "distance_px": 807.0489452319482,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.523196,
+    "event": "track_created",
+    "id": 438,
+    "kind": "Yapay",
+    "distance_px": 704.9007022269165,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.523196,
+    "event": "track_created",
+    "id": 439,
+    "kind": "Yapay",
+    "distance_px": 251.54323684011067,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.59327,
+    "event": "track_created",
+    "id": 440,
+    "kind": "Yapay",
+    "distance_px": 623.6449310304703,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.59327,
+    "event": "track_created",
+    "id": 441,
+    "kind": "Yapay",
+    "distance_px": 405.12343797909296,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.72874,
+    "event": "zone_entry",
+    "id": 194,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619012.72874,
+    "event": "track_created",
+    "id": 442,
+    "kind": "Yapay",
+    "distance_px": 715.6339846597562,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.826358,
+    "event": "track_created",
+    "id": 443,
+    "kind": "Yapay",
+    "distance_px": 324.7214190656354,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.826358,
+    "event": "track_created",
+    "id": 444,
+    "kind": "Yapay",
+    "distance_px": 52.038447325030745,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.8926568,
+    "event": "track_created",
+    "id": 445,
+    "kind": "Yapay",
+    "distance_px": 520.7782637553147,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.8926568,
+    "event": "track_created",
+    "id": 446,
+    "kind": "Yapay",
+    "distance_px": 271.5363695713707,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.8926568,
+    "event": "track_created",
+    "id": 447,
+    "kind": "Yapay",
+    "distance_px": 618.3283917143058,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619012.8926568,
+    "event": "track_created",
+    "id": 448,
+    "kind": "Yapay",
+    "distance_px": 238.949785519887,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619013.02861,
+    "event": "track_created",
+    "id": 449,
+    "kind": "Yapay",
+    "distance_px": 630.2079022037092,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619013.02861,
+    "event": "track_created",
+    "id": 450,
+    "kind": "Yapay",
+    "distance_px": 429.23653153011105,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619013.0953941,
+    "event": "track_created",
+    "id": 451,
+    "kind": "Yapay",
+    "distance_px": 719.6283763165541,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619013.0953941,
+    "event": "track_created",
+    "id": 452,
+    "kind": "Yapay",
+    "distance_px": 127.3184982632139,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619013.229621,
+    "event": "track_created",
+    "id": 453,
+    "kind": "Yapay",
+    "distance_px": 263.79727064547126,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619013.360659,
+    "event": "track_created",
+    "id": 454,
+    "kind": "Yapay",
+    "distance_px": 297.9681191000138,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619013.360659,
+    "event": "track_created",
+    "id": 455,
+    "kind": "Yapay",
+    "distance_px": 289.16777137156896,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619013.427543,
+    "event": "track_created",
+    "id": 456,
+    "kind": "Yapay",
+    "distance_px": 254.011810749028,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619013.4944808,
+    "event": "zone_entry",
+    "id": 194,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619013.760892,
+    "event": "zone_entry",
+    "id": 443,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619013.959969,
+    "event": "track_created",
+    "id": 457,
+    "kind": "Yapay",
+    "distance_px": 200.6888138387389,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619014.0249841,
+    "event": "track_created",
+    "id": 458,
+    "kind": "Yapay",
+    "distance_px": 202.05444810743464,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619014.160778,
+    "event": "track_created",
+    "id": 459,
+    "kind": "Yapay",
+    "distance_px": 432.5413275052454,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619014.229491,
+    "event": "track_created",
+    "id": 460,
+    "kind": "Yapay",
+    "distance_px": 767.8131283066213,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619014.493346,
+    "event": "track_created",
+    "id": 461,
+    "kind": "Yapay",
+    "distance_px": 254.16726775885206,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619015.027777,
+    "event": "zone_entry",
+    "id": 194,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619015.361862,
+    "event": "track_created",
+    "id": 462,
+    "kind": "Yapay",
+    "distance_px": 517.3751057018495,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619015.361862,
+    "event": "track_created",
+    "id": 463,
+    "kind": "Yapay",
+    "distance_px": 264.7753764986465,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619015.628164,
+    "event": "zone_entry",
+    "id": 194,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619015.628164,
+    "event": "track_created",
+    "id": 464,
+    "kind": "Yapay",
+    "distance_px": 253.03161857759991,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619015.8273122,
+    "event": "track_created",
+    "id": 465,
+    "kind": "Yapay",
+    "distance_px": 514.6571674425608,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619016.093536,
+    "event": "track_created",
+    "id": 466,
+    "kind": "Yapay",
+    "distance_px": 952.2709698399926,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619016.159223,
+    "event": "track_created",
+    "id": 467,
+    "kind": "Yapay",
+    "distance_px": 459.3930778755814,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619016.2923079,
+    "event": "track_created",
+    "id": 468,
+    "kind": "Yapay",
+    "distance_px": 903.9253287744513,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619016.3973289,
+    "event": "zone_entry",
+    "id": 194,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619016.5295439,
+    "event": "track_created",
+    "id": 469,
+    "kind": "Yapay",
+    "distance_px": 899.2357866544235,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619016.5955992,
+    "event": "track_created",
+    "id": 470,
+    "kind": "Yapay",
+    "distance_px": 201.0696396774013,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619016.6633909,
+    "event": "zone_entry",
+    "id": 194,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619017.3266602,
+    "event": "track_created",
+    "id": 471,
+    "kind": "Yapay",
+    "distance_px": 251.4537730876194,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619017.461637,
+    "event": "track_created",
+    "id": 472,
+    "kind": "Yapay",
+    "distance_px": 290.34117861577954,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619017.461637,
+    "event": "track_created",
+    "id": 473,
+    "kind": "Yapay",
+    "distance_px": 206.52602741543254,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619017.593856,
+    "event": "track_created",
+    "id": 474,
+    "kind": "Yapay",
+    "distance_px": 426.38011210655685,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619018.5629811,
+    "event": "track_created",
+    "id": 475,
+    "kind": "Yapay",
+    "distance_px": 275.98007174431996,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619018.8286562,
+    "event": "track_created",
+    "id": 476,
+    "kind": "Yapay",
+    "distance_px": 462.1655547528396,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619019.7623,
+    "event": "track_created",
+    "id": 477,
+    "kind": "Yapay",
+    "distance_px": 296.9663280575762,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619019.7623,
+    "event": "track_created",
+    "id": 478,
+    "kind": "Yapay",
+    "distance_px": 211.6246677492962,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619020.330254,
+    "event": "track_created",
+    "id": 479,
+    "kind": "Yapay",
+    "distance_px": 415.5406117336788,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619020.7290812,
+    "event": "track_created",
+    "id": 480,
+    "kind": "Yapay",
+    "distance_px": 461.50297940533386,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619020.9288871,
+    "event": "track_created",
+    "id": 481,
+    "kind": "Yapay",
+    "distance_px": 430.30454331786916,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619020.997217,
+    "event": "track_created",
+    "id": 482,
+    "kind": "Yapay",
+    "distance_px": 460.02717311045876,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.1285582,
+    "event": "track_created",
+    "id": 483,
+    "kind": "Yapay",
+    "distance_px": 418.12199176795286,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.227019,
+    "event": "track_created",
+    "id": 484,
+    "kind": "Yapay",
+    "distance_px": 418.00119617053724,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.3613791,
+    "event": "track_created",
+    "id": 485,
+    "kind": "Yapay",
+    "distance_px": 174.9571376080439,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.3613791,
+    "event": "track_created",
+    "id": 486,
+    "kind": "Yapay",
+    "distance_px": 280.9590717524529,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.3613791,
+    "event": "track_created",
+    "id": 487,
+    "kind": "Yapay",
+    "distance_px": 286.0069929215018,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 488,
+    "kind": "Yapay",
+    "distance_px": 169.5228598154243,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 489,
+    "kind": "Yapay",
+    "distance_px": 296.2043213729334,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 490,
+    "kind": "Yapay",
+    "distance_px": 115.0,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 491,
+    "kind": "Yapay",
+    "distance_px": 56.568542494923804,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 492,
+    "kind": "Yapay",
+    "distance_px": 209.09328061896204,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 493,
+    "kind": "Yapay",
+    "distance_px": 90.24965373894793,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 494,
+    "kind": "Yapay",
+    "distance_px": 135.94851966829208,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 495,
+    "kind": "Yapay",
+    "distance_px": 248.24383174612822,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 496,
+    "kind": "Yapay",
+    "distance_px": 304.3846251044885,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 497,
+    "kind": "Yapay",
+    "distance_px": 197.20294115453754,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.428311,
+    "event": "track_created",
+    "id": 498,
+    "kind": "Yapay",
+    "distance_px": 227.88154817799528,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.497828,
+    "event": "track_created",
+    "id": 499,
+    "kind": "Yapay",
+    "distance_px": 152.55163060419903,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.497828,
+    "event": "track_created",
+    "id": 500,
+    "kind": "Yapay",
+    "distance_px": 304.4240463563941,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.497828,
+    "event": "track_created",
+    "id": 501,
+    "kind": "Yapay",
+    "distance_px": 261.1225765804252,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.497828,
+    "event": "track_created",
+    "id": 502,
+    "kind": "Yapay",
+    "distance_px": 251.4478077056947,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.5648189,
+    "event": "track_created",
+    "id": 503,
+    "kind": "Yapay",
+    "distance_px": 73.40980860893183,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.631055,
+    "event": "track_created",
+    "id": 504,
+    "kind": "Yapay",
+    "distance_px": 223.94642216387385,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.631055,
+    "event": "track_created",
+    "id": 505,
+    "kind": "Yapay",
+    "distance_px": 222.1823575354263,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.631055,
+    "event": "track_created",
+    "id": 506,
+    "kind": "Yapay",
+    "distance_px": 145.0,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.6959848,
+    "event": "track_created",
+    "id": 507,
+    "kind": "Yapay",
+    "distance_px": 127.7810627597063,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.6959848,
+    "event": "track_created",
+    "id": 508,
+    "kind": "Yapay",
+    "distance_px": 145.69145479402695,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.6959848,
+    "event": "track_created",
+    "id": 509,
+    "kind": "İnsan",
+    "distance_px": 292.47905907944926,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.6959848,
+    "event": "track_created",
+    "id": 510,
+    "kind": "Yapay",
+    "distance_px": 264.7640458974745,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.831126,
+    "event": "track_created",
+    "id": 511,
+    "kind": "Yapay",
+    "distance_px": 534.063666616631,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619021.831126,
+    "event": "track_created",
+    "id": 512,
+    "kind": "Yapay",
+    "distance_px": 296.4472971710149,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619022.0350661,
+    "event": "track_created",
+    "id": 513,
+    "kind": "Yapay",
+    "distance_px": 114.52947218947621,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619022.099363,
+    "event": "track_created",
+    "id": 514,
+    "kind": "Yapay",
+    "distance_px": 43.18564576337837,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619022.739944,
+    "event": "track_created",
+    "id": 515,
+    "kind": "Yapay",
+    "distance_px": 319.100297712177,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.099856,
+    "event": "track_created",
+    "id": 516,
+    "kind": "Yapay",
+    "distance_px": 208.65521800328887,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.099856,
+    "event": "track_created",
+    "id": 517,
+    "kind": "Yapay",
+    "distance_px": 72.24956747275377,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.164431,
+    "event": "track_created",
+    "id": 518,
+    "kind": "Yapay",
+    "distance_px": 177.341478509682,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.164431,
+    "event": "track_created",
+    "id": 519,
+    "kind": "Yapay",
+    "distance_px": 235.05318547086316,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.2296488,
+    "event": "track_created",
+    "id": 520,
+    "kind": "Yapay",
+    "distance_px": 191.20669444347394,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.2296488,
+    "event": "track_created",
+    "id": 521,
+    "kind": "Yapay",
+    "distance_px": 238.51624682608102,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.297086,
+    "event": "track_created",
+    "id": 522,
+    "kind": "Yapay",
+    "distance_px": 215.52262062252305,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.297086,
+    "event": "track_created",
+    "id": 523,
+    "kind": "Yapay",
+    "distance_px": 272.30313990110363,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.3632388,
+    "event": "track_created",
+    "id": 524,
+    "kind": "Yapay",
+    "distance_px": 226.7531697683629,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.564026,
+    "event": "track_created",
+    "id": 525,
+    "kind": "Yapay",
+    "distance_px": 360.6494142515692,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.6953018,
+    "event": "track_created",
+    "id": 526,
+    "kind": "Yapay",
+    "distance_px": 110.57124400132251,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.831327,
+    "event": "track_created",
+    "id": 527,
+    "kind": "Yapay",
+    "distance_px": 494.71001607002063,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619023.89823,
+    "event": "track_created",
+    "id": 528,
+    "kind": "Yapay",
+    "distance_px": 500.5856570058714,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619024.098222,
+    "event": "track_created",
+    "id": 529,
+    "kind": "Yapay",
+    "distance_px": 427.76629133207774,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619024.4333608,
+    "event": "track_created",
+    "id": 530,
+    "kind": "Yapay",
+    "distance_px": 425.65948832370697,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619024.4333608,
+    "event": "track_created",
+    "id": 531,
+    "kind": "Yapay",
+    "distance_px": 248.48541204666319,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619024.799032,
+    "event": "track_created",
+    "id": 532,
+    "kind": "Yapay",
+    "distance_px": 505.43644506505467,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619024.8676338,
+    "event": "track_created",
+    "id": 533,
+    "kind": "Yapay",
+    "distance_px": 208.75344308537763,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.1324,
+    "event": "track_created",
+    "id": 534,
+    "kind": "Yapay",
+    "distance_px": 535.2382647008714,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.202467,
+    "event": "track_created",
+    "id": 535,
+    "kind": "Yapay",
+    "distance_px": 240.21656895393377,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.269299,
+    "event": "track_created",
+    "id": 536,
+    "kind": "Yapay",
+    "distance_px": 242.7385424690525,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.33067,
+    "event": "track_created",
+    "id": 537,
+    "kind": "Yapay",
+    "distance_px": 119.21828718783038,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.33067,
+    "event": "track_created",
+    "id": 538,
+    "kind": "Yapay",
+    "distance_px": 116.69190203266035,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.33067,
+    "event": "track_created",
+    "id": 539,
+    "kind": "Yapay",
+    "distance_px": 280.0285699709942,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.3984509,
+    "event": "track_created",
+    "id": 540,
+    "kind": "Yapay",
+    "distance_px": 329.67408148048276,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.597661,
+    "event": "track_created",
+    "id": 541,
+    "kind": "Yapay",
+    "distance_px": 258.0310058888272,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.666783,
+    "event": "track_created",
+    "id": 542,
+    "kind": "Yapay",
+    "distance_px": 426.88171663822754,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.666783,
+    "event": "zone_entry",
+    "id": 443,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619025.666783,
+    "event": "track_created",
+    "id": 543,
+    "kind": "Yapay",
+    "distance_px": 296.0827587010091,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.666783,
+    "event": "track_created",
+    "id": 544,
+    "kind": "Yapay",
+    "distance_px": 264.19689627245816,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.73322,
+    "event": "track_created",
+    "id": 545,
+    "kind": "Yapay",
+    "distance_px": 561.2076264627914,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.73322,
+    "event": "track_created",
+    "id": 546,
+    "kind": "Yapay",
+    "distance_px": 177.36967046256808,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.797483,
+    "event": "track_created",
+    "id": 547,
+    "kind": "Yapay",
+    "distance_px": 603.8012918171011,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.869264,
+    "event": "track_created",
+    "id": 548,
+    "kind": "Yapay",
+    "distance_px": 1048.6143237625547,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.869264,
+    "event": "track_created",
+    "id": 549,
+    "kind": "Yapay",
+    "distance_px": 300.4080558174164,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.869264,
+    "event": "track_created",
+    "id": 550,
+    "kind": "Yapay",
+    "distance_px": 142.68847185389575,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.932338,
+    "event": "track_created",
+    "id": 551,
+    "kind": "Yapay",
+    "distance_px": 509.0117876827608,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619025.932338,
+    "event": "track_created",
+    "id": 552,
+    "kind": "Yapay",
+    "distance_px": 950.013157803617,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.001397,
+    "event": "track_created",
+    "id": 553,
+    "kind": "Yapay",
+    "distance_px": 414.5949830859027,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.064686,
+    "event": "track_created",
+    "id": 554,
+    "kind": "Yapay",
+    "distance_px": 431.4776935138131,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.135173,
+    "event": "track_created",
+    "id": 555,
+    "kind": "Yapay",
+    "distance_px": 208.90428430264421,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.269154,
+    "event": "track_created",
+    "id": 556,
+    "kind": "Yapay",
+    "distance_px": 303.89800920703647,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.498118,
+    "event": "zone_entry",
+    "id": 540,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619026.630908,
+    "event": "track_created",
+    "id": 557,
+    "kind": "Yapay",
+    "distance_px": 567.4900880191653,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.699417,
+    "event": "track_created",
+    "id": 558,
+    "kind": "Yapay",
+    "distance_px": 41.10960958218894,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.766934,
+    "event": "track_created",
+    "id": 559,
+    "kind": "Yapay",
+    "distance_px": 486.49049322674335,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.8333938,
+    "event": "track_created",
+    "id": 560,
+    "kind": "Yapay",
+    "distance_px": 468.7899316324957,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.8333938,
+    "event": "track_created",
+    "id": 561,
+    "kind": "Yapay",
+    "distance_px": 909.9857141735798,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.93399,
+    "event": "zone_entry",
+    "id": 540,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619026.93399,
+    "event": "track_created",
+    "id": 562,
+    "kind": "Yapay",
+    "distance_px": 887.4649288845164,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619026.999682,
+    "event": "track_created",
+    "id": 563,
+    "kind": "Yapay",
+    "distance_px": 870.278690995017,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.130649,
+    "event": "track_created",
+    "id": 564,
+    "kind": "Yapay",
+    "distance_px": 477.58664135421543,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.2645812,
+    "event": "track_created",
+    "id": 565,
+    "kind": "Yapay",
+    "distance_px": 1018.8998969476835,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.3319402,
+    "event": "zone_entry",
+    "id": 540,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619027.3319402,
+    "event": "track_created",
+    "id": 566,
+    "kind": "Yapay",
+    "distance_px": 942.3868632361128,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.399704,
+    "event": "track_created",
+    "id": 567,
+    "kind": "Yapay",
+    "distance_px": 984.6115985504132,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.399704,
+    "event": "track_created",
+    "id": 568,
+    "kind": "Yapay",
+    "distance_px": 915.5462850123962,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.467108,
+    "event": "track_created",
+    "id": 569,
+    "kind": "Yapay",
+    "distance_px": 446.19838637090567,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.467108,
+    "event": "track_created",
+    "id": 570,
+    "kind": "Yapay",
+    "distance_px": 867.8047015313988,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.532258,
+    "event": "zone_entry",
+    "id": 540,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619027.532258,
+    "event": "track_created",
+    "id": 571,
+    "kind": "Yapay",
+    "distance_px": 978.1865875179438,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.601682,
+    "event": "track_created",
+    "id": 572,
+    "kind": "Yapay",
+    "distance_px": 990.5836663301086,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.667136,
+    "event": "track_created",
+    "id": 573,
+    "kind": "Yapay",
+    "distance_px": 994.9733664777165,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.667136,
+    "event": "track_created",
+    "id": 574,
+    "kind": "Yapay",
+    "distance_px": 1016.9955752116133,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.73357,
+    "event": "track_created",
+    "id": 575,
+    "kind": "Yapay",
+    "distance_px": 693.0028859968767,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.937649,
+    "event": "track_created",
+    "id": 576,
+    "kind": "Yapay",
+    "distance_px": 716.7126341847198,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.999905,
+    "event": "track_created",
+    "id": 577,
+    "kind": "Yapay",
+    "distance_px": 867.5765095943989,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.999905,
+    "event": "track_created",
+    "id": 578,
+    "kind": "Yapay",
+    "distance_px": 903.1600079720095,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619027.999905,
+    "event": "track_created",
+    "id": 579,
+    "kind": "Yapay",
+    "distance_px": 1042.297942049201,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.070216,
+    "event": "track_created",
+    "id": 580,
+    "kind": "Yapay",
+    "distance_px": 292.61749776799064,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.070216,
+    "event": "track_created",
+    "id": 581,
+    "kind": "Yapay",
+    "distance_px": 326.0322069980204,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.2675278,
+    "event": "zone_entry",
+    "id": 540,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619028.3356102,
+    "event": "track_created",
+    "id": 582,
+    "kind": "Yapay",
+    "distance_px": 568.1909890168973,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.4030972,
+    "event": "track_created",
+    "id": 583,
+    "kind": "Yapay",
+    "distance_px": 409.8109320162165,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.4030972,
+    "event": "track_created",
+    "id": 584,
+    "kind": "Yapay",
+    "distance_px": 216.00231480241132,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.468229,
+    "event": "track_created",
+    "id": 585,
+    "kind": "Yapay",
+    "distance_px": 607.6684951517562,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.534378,
+    "event": "track_created",
+    "id": 586,
+    "kind": "Yapay",
+    "distance_px": 226.01991062736045,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.735523,
+    "event": "track_created",
+    "id": 587,
+    "kind": "Yapay",
+    "distance_px": 225.56817151362466,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.8025851,
+    "event": "track_created",
+    "id": 588,
+    "kind": "Yapay",
+    "distance_px": 32.984845004941285,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.867744,
+    "event": "track_created",
+    "id": 589,
+    "kind": "Yapay",
+    "distance_px": 778.4972703869937,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.867744,
+    "event": "track_created",
+    "id": 590,
+    "kind": "Yapay",
+    "distance_px": 623.2054235964254,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.867744,
+    "event": "track_created",
+    "id": 591,
+    "kind": "Yapay",
+    "distance_px": 222.0022522408275,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.867744,
+    "event": "track_created",
+    "id": 592,
+    "kind": "Yapay",
+    "distance_px": 220.90722034374522,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.934411,
+    "event": "track_created",
+    "id": 593,
+    "kind": "Yapay",
+    "distance_px": 708.9781378857884,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.934411,
+    "event": "track_created",
+    "id": 594,
+    "kind": "Yapay",
+    "distance_px": 632.159789926566,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.934411,
+    "event": "track_created",
+    "id": 595,
+    "kind": "Yapay",
+    "distance_px": 572.1057594536171,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.934411,
+    "event": "track_created",
+    "id": 596,
+    "kind": "Yapay",
+    "distance_px": 217.33154395991392,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.934411,
+    "event": "track_created",
+    "id": 597,
+    "kind": "Yapay",
+    "distance_px": 213.5883891975404,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619028.934411,
+    "event": "track_created",
+    "id": 598,
+    "kind": "Yapay",
+    "distance_px": 293.0187707297947,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.0022862,
+    "event": "track_created",
+    "id": 599,
+    "kind": "Yapay",
+    "distance_px": 742.1381273051534,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.0022862,
+    "event": "track_created",
+    "id": 600,
+    "kind": "Yapay",
+    "distance_px": 513.3546532369215,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.0022862,
+    "event": "zone_entry",
+    "id": 569,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619029.0022862,
+    "event": "track_created",
+    "id": 601,
+    "kind": "Yapay",
+    "distance_px": 103.40696301506972,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.1369758,
+    "event": "track_created",
+    "id": 602,
+    "kind": "Yapay",
+    "distance_px": 216.8893727225933,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.1369758,
+    "event": "track_created",
+    "id": 603,
+    "kind": "Yapay",
+    "distance_px": 85.0881895447306,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.202463,
+    "event": "zone_entry",
+    "id": 595,
+    "kind": "Yapay"
+  },
+  {
+    "timestamp": 1764619029.202463,
+    "event": "track_created",
+    "id": 604,
+    "kind": "Yapay",
+    "distance_px": 279.8035024798653,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.2722418,
+    "event": "track_created",
+    "id": 605,
+    "kind": "Yapay",
+    "distance_px": 487.8042640240038,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.2722418,
+    "event": "track_created",
+    "id": 606,
+    "kind": "Yapay",
+    "distance_px": 450.4087032906891,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.2722418,
+    "event": "track_created",
+    "id": 607,
+    "kind": "Yapay",
+    "distance_px": 503.2573894142042,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.3335621,
+    "event": "track_created",
+    "id": 608,
+    "kind": "Yapay",
+    "distance_px": 549.8454328263535,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.4674602,
+    "event": "track_created",
+    "id": 609,
+    "kind": "Yapay",
+    "distance_px": 357.17362724590964,
+    "speed_px_s": 0.0
+  },
+  {
+    "timestamp": 1764619029.532671,
+    "event": "track_created",
+    "id": 610,
+    "kind": "Yapay",
+    "distance_px": 441.10769660027466,
+    "speed_px_s": 0.0
+  }
+]
